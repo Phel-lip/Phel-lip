@@ -3,15 +3,15 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0B1120,50:38BDF8,100:0B1120&section=header" width="100%" />
 </p>
 
-# Olá, prazer! Eu sou o Phellip 👋
+# Olá, prazer! Eu sou o Thasso 👋
 
-**`Desenvolvedor Full Stack`** **`Game Dev`**
+**`Web Developer`**
 
-Me chamo Thasso Felipe de Holanda, sou de Alagoas e estou concluindo a graduação em **Jogos Digitais pelo Instituto Federal da Bahia (IFBA)**. 🎓 *Carregando... fase bônus: TCC* 🧑🏻‍💻
+Graduando em Jogos Digitais pelo Instituto Federal da Bahia (IFBA).
 
-Durante a graduação, participei de projetos colaborativos de desenvolvimento de jogos, alguns disponíveis no meu [itch.io](https://phel-lip.itch.io/).
+Desenvolvo aplicações web utilizando JavaScript, React, C#/.NET e PostgreSQL, com interesse em interfaces, APIs REST e desenvolvimento de produtos digitais.
 
-Atualmente, busco minha **primeira oportunidade como desenvolvedor web**.
+Atualmente, busco uma oportunidade de estágio em desenvolvimento de software para contribuir com projetos reais e evoluir tecnicamente em equipe.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/thassoholanda/">
