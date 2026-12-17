@@ -11,7 +11,7 @@ Graduando em Jogos Digitais pelo Instituto Federal da Bahia (IFBA).
 
 Desenvolvo aplicações web utilizando JavaScript, React, C#/.NET e PostgreSQL, com interesse em interfaces, APIs REST e desenvolvimento de produtos digitais.
 
-Atualmente, busco uma oportunidade de estágio / trainee em desenvolvimento de software para contribuir com projetos reais e evoluir tecnicamente em equipe.
+Atualmente, busco uma oportunidade de estágio ou trainee em desenvolvimento de software para contribuir com projetos reais e evoluir tecnicamente em equipe.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/thassoholanda/">
